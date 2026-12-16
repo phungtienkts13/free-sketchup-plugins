@@ -1,23 +1,27 @@
-# Free SketchUp Plugins (No LibFredo6 Required)
+# 8 Free Standalone SketchUp Plugins ($0+ · No LibFredo6 Needed)
 
-A small collection of **8 free SketchUp extensions** I wrote for everyday architecture and interior modeling. None of them require external helper libraries — just install the `.rbz` in SketchUp (2017–2027) and use them right away.
+A practical set of **8 free standalone `.rbz` extensions** for **SketchUp 2017–2027** built by an architect (Timmy / Phung Tien KTS). None of them require LibFredo6, TT_Lib2, or external frameworks.
 
-Every plugin here is **$0+ on Gumroad** (type `0` at checkout to download free).
+**Full Comparison & Visual Previews:** [phungtienkts13.github.io/free-sketchup-plugins](https://phungtienkts13.github.io/free-sketchup-plugins/)
 
-### The 8 free plugins
-1. **[VN PushPull Pro](https://phungtienkts.gumroad.com/l/vnpushpull)** — Fast C++ alternative to Joint Push Pull for curved walls and organic shells.
-2. **[VN Corner Pro](https://phungtienkts.gumroad.com/l/vncorner)** — Clean round corners and 45° bevels that stay watertight solids.
-3. **[VN Bender](https://phungtienkts.gumroad.com/l/vnbender)** — Two-step Shape Bender alternative along any drawn curve.
-4. **[VN Helix Pro](https://phungtienkts.gumroad.com/l/djnzhd)** — Draw smooth 1–6 strand solid helices, spirals, and handrails.
-5. **[VN Mirror Pro](https://phungtienkts.gumroad.com/l/frqcik)** — Simple 3-point plane 3D mirror tool.
-6. **[VN Clean Edge](https://phungtienkts.gumroad.com/l/jqrwuq)** — Clears stray edges in one click without breaking faces.
-7. **[VN Calculator Pro](https://phungtienkts.gumroad.com/l/vncalculator)** — Live 3D area, length, and architectural calculator inside SketchUp.
-8. **[VN Scene Export Pro](https://phungtienkts.gumroad.com/l/vnsceneexport)** — Batch export scenes to crisp high-resolution PNG or JPG.
+| Plugin | What It Solves / Replaces | Platform | Details & Install |
+|---|---|---|---|
+| **VN PushPull Pro** | C++ Joint Push Pull alternative for curved walls & shells | Windows (C++17) | [Specs & Free .RBZ](https://phungtienkts13.github.io/plugins/vn-pushpull-pro/) |
+| **VN Corner Pro** | 1-click Round Corner & 45° Bevel (watertight quads) | Windows & macOS | [Specs & Free .RBZ](https://phungtienkts13.github.io/plugins/vn-corner-pro/) |
+| **VN Bender** | 2-step solid Shape Bender (Inner / Center / Outer align) | Windows & macOS | [Specs & Free .RBZ](https://phungtienkts13.github.io/plugins/vn-bender/) |
+| **VN Helix Pro** | Smooth 1–6 strand solid helices, ropes & spiral railings | Windows & macOS | [Specs & Free .RBZ](https://phungtienkts13.github.io/plugins/vn-helix-pro/) |
+| **VN Mirror Pro** | Exact 3-point plane 3D mirror across any angled axis | Windows & macOS | [Specs & Free .RBZ](https://phungtienkts13.github.io/plugins/vn-mirror-pro/) |
+| **VN Clean Edge** | 1-click stray & coplanar edge cleanup without breaking faces | Windows & macOS | [Specs & Free .RBZ](https://phungtienkts13.github.io/plugins/vn-clean-edge/) |
+| **VN Calculator Pro** | In-SketchUp 3D area, length & architectural calculator | Windows & macOS | [Specs & Free .RBZ](https://phungtienkts13.github.io/plugins/vn-calculator-pro/) |
+| **VN Scene Export Pro** | Batch export scenes to crisp 4K PNG (transparent) / JPG | Windows & macOS | [Specs & Free .RBZ](https://phungtienkts13.github.io/plugins/vn-scene-export-pro/) |
 
-### How to install
-SketchUp → **Extensions → Extension Manager → Install Extension** → pick the `.rbz` file → restart SketchUp.
+## Quick Install (.RBZ)
+1. Download the `.rbz` file from the links above (type `0` on Gumroad to download free).
+2. In SketchUp: **Extensions → Extension Manager → Install Extension**.
+3. Restart SketchUp once if installing `VN PushPull Pro`.
 
-### Looking for more tools?
-Browse all 8 Pro tools at **[phungtienkts.gumroad.com](https://phungtienkts.gumroad.com/)** (or all 8 together for **$29 instead of $57** in the **[Bundle](https://phungtienkts.gumroad.com/l/sketchup-pro-bundle)**). Website: **[phungtienkts13.github.io](https://phungtienkts13.github.io/)**.
+## Also Available (Pro Architecture Tools)
+- **[VN Surface Pro](https://phungtienkts13.github.io/plugins/vn-surface-pro/)** (7-Day Free Trial · Win & Mac) — Sculpt Bézier & B-Spline roofs, Quad shells, waffle ribs, diagrids, and curved louvers directly in SketchUp.
+- **[All 17 Plugins Catalog](https://phungtienkts13.github.io/)** — Browse all 8 free tools + 9 Pro extensions (including Native Dark Mode, 60 FPS Cloth, Fluted Wall Panels, and Image-to-3D Trace).
 
 Questions or bug reports: **phungtien.kts@gmail.com**
